@@ -11,7 +11,10 @@
     "Tags": [
      "repo:datadog-cdk",
      "env:test",
-     "type:cdk-integration-test"
+     "type:cdk-integration-test",
+     "source:datadog-cdk-construct",
+     "datadog-cdk-version:2",
+     "cdk-stack:datadogcdk-integration-slo-metric"
     ],
     "Thresholds": [
      {
