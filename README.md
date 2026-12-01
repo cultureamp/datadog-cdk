@@ -22,7 +22,7 @@ Currently supports AWS CDK v2 [^1] on the following resource types:
 
 - `source:datadog-cdk-construct`
 - `datadog-cdk-version:<major version>`
-- `cdk-stack:<stack name>`
+- `cdk-stack:<stack name, lowercased>`
 
 If you already pass a tag with one of these keys, your value is kept. The version tag holds only the major version, so minor and patch upgrades don't update your resources.
 

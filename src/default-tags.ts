@@ -33,7 +33,10 @@ export function withDefaultTags(
   const defaults = [
     "source:datadog-cdk-construct",
     `datadog-cdk-version:${MAJOR_VERSION}`,
-    ...(cdk.Token.isUnresolved(stackName) ? [] : [`cdk-stack:${stackName}`]),
+    // Datadog stores tags lowercased; matching that keeps drift detection clean.
+    ...(cdk.Token.isUnresolved(stackName)
+      ? []
+      : [`cdk-stack:${stackName.toLowerCase()}`]),
   ]
   const used = new Set((tags ?? []).map(tagKey))
   return [...(tags ?? []), ...defaults.filter(t => !used.has(tagKey(t)))]

@@ -18,7 +18,7 @@ const MAJOR = JSON.parse(
 const DEFAULTS = [
   "source:datadog-cdk-construct",
   `datadog-cdk-version:${MAJOR}`,
-  "cdk-stack:TestStack",
+  "cdk-stack:teststack",
 ]
 
 const CONTEXT_KEY = "@cultureamp/datadog-cdk:defaultTags"
@@ -109,5 +109,25 @@ describe.each(cases)("Given a %s", (_name, type, make) => {
     make(stack, { tags: ["team:sre"] })
     const resource = stack.node.findChild("Resource") as CfnMonitor | CfnSlo
     expect(resource.props.tags).toEqual(["team:sre"])
+  })
+
+  test("When tags are an unresolved token, then it passes them through unchanged", () => {
+    const stack = new cdk.Stack(new cdk.App(), "TestStack")
+    const param = new cdk.CfnParameter(stack, "Tags", {
+      type: "CommaDelimitedList",
+    })
+    make(stack, { tags: param.valueAsList })
+    const resources = Template.fromStack(stack).findResources(type)
+    expect(Object.values(resources)[0].Properties.Tags).toEqual({ Ref: "Tags" })
+  })
+
+  test("When the stack name is an unresolved token, then it leaves out cdk-stack", () => {
+    const parent = new cdk.Stack(new cdk.App(), "TestStack")
+    const nested = new cdk.NestedStack(parent, "Nested")
+    make(nested, {})
+    const resources = Template.fromStack(nested).findResources(type)
+    expect(Object.values(resources)[0].Properties.Tags).toEqual(
+      DEFAULTS.slice(0, 2),
+    )
   })
 })
