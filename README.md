@@ -16,6 +16,20 @@ Currently supports AWS CDK v2 [^1] on the following resource types:
 
 [^1]: v1 support is present via the v1.0.0 release of the package
 
+## Default tags
+
+`CfnMonitor` and `CfnSlo` add these tags after any tags you pass:
+
+- `source:datadog-cdk-construct`
+- `datadog-cdk-version:<major version>`
+- `cdk-stack:<stack name, lowercased>`
+
+If you already pass a tag with one of these keys, your value is kept. The version tag holds only the major version, so minor and patch upgrades don't update your resources.
+
+To turn the tags off for one resource, pass `defaultTags: false`. To turn them off for an app, a stack or any other part of the construct tree, set the CDK context key `@cultureamp/datadog-cdk:defaultTags` to `false`, for example in `cdk.json`. A `defaultTags` prop overrides the context key.
+
+Dashboards, downtimes and users get no default tags. The Datadog dashboard API accepts only `team:` tags, and a downtime's tags select the monitors it mutes.
+
 ## Status
 
 This package is currently released as a public package on the Github NPM repository.

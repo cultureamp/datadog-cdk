@@ -12,8 +12,10 @@
     ".": "./dist/index.js"
   },
   "scripts": {
-    "prebuildpackage": "pnpm run clean && pnpm run build --project tsconfig.dist.json && npm pkg delete scripts",
+    "prebuildpackage": "pnpm run clean && pnpm run write-version && pnpm run build --project tsconfig.dist.json && npm pkg delete scripts",
     "preinstall": "npx only-allow pnpm",
+    "write-version": "node scripts/write-version.cjs",
+    "version": "pnpm run write-version && git add src/version.ts",
     "build": "tsc",
     "clean": "tsc --build --clean && (rm -rf dist || true)",
     "test": "jest",
