@@ -1,15 +1,11 @@
 import * as cdk from "aws-cdk-lib"
 import type * as constructs from "constructs"
-import { join } from "path"
-import { readFileSync } from "fs"
+import { VERSION } from "./version"
 
 export const DEFAULT_TAGS_CONTEXT_KEY = "@cultureamp/datadog-cdk:defaultTags"
 
-// Resolves from both src/ (tests) and dist/ (published package).
 // Major only: a minor or patch release must not update every deployed resource.
-const MAJOR_VERSION: string = JSON.parse(
-  readFileSync(join(__dirname, "..", "package.json"), "utf8"),
-).version.split(".")[0]
+const MAJOR_VERSION = VERSION.split(".")[0]
 
 const tagKey = (tag: string) => tag.split(":")[0]
 
