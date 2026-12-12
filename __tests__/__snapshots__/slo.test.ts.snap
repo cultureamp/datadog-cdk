@@ -13,6 +13,11 @@ exports[`Given an SLO construct When I supply default values Then the template s
     "TestSlo": {
       "Properties": {
         "Name": "TestSlo",
+        "Tags": [
+          "source:datadog-cdk-construct",
+          "datadog-cdk-version:2",
+          "cdk-stack:teststack",
+        ],
         "Thresholds": [
           {
             "Target": 100,
@@ -82,6 +87,9 @@ exports[`Given an SLO construct When I supply optional values Then the template 
         },
         "Tags": [
           "asset:testasset",
+          "source:datadog-cdk-construct",
+          "datadog-cdk-version:2",
+          "cdk-stack:teststack",
         ],
         "Thresholds": [
           {
