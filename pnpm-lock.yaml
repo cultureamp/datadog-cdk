@@ -186,8 +186,8 @@ importers:
   .:
     devDependencies:
       '@aws-cdk/integ-runner':
-        specifier: 2.209.0
-        version: 2.209.0
+        specifier: 2.210.1
+        version: 2.210.1
       '@aws-cdk/integ-tests-alpha':
         specifier: 2.122.0-alpha.0
         version: 2.122.0-alpha.0(aws-cdk-lib@2.279.0(constructs@10.8.1))(constructs@10.8.1)
@@ -207,8 +207,8 @@ importers:
         specifier: ^8.75.0
         version: 8.75.0(@typescript/typescript6@6.0.2)(eslint@8.57.1(supports-color@8.1.1))(supports-color@8.1.1)
       aws-cdk:
-        specifier: 2.1150.0
-        version: 2.1150.0
+        specifier: 2.1151.0
+        version: 2.1151.0
       aws-cdk-lib:
         specifier: 2.279.0
         version: 2.279.0(constructs@10.8.1)
@@ -270,8 +270,8 @@ packages:
   '@aws-cdk/asset-node-proxy-agent-v6@2.1.3':
     resolution: {integrity: sha512-98We1QWfin9vtuuQtNFhIIAEWb8CreyYTAP0Vn8HqSBoNiFJM9nZgifJeQawT9Wq0NX1HCNFlxCyTccIrK1PSA==}
 
-  '@aws-cdk/aws-service-spec@0.1.239':
-    resolution: {integrity: sha512-U3adWvTH3q2UTBGjtc6Tx6ZSgvJ3GGuJcajI95EzfithDrWlBlxMN5rFu2A3drGD/UZXDaVN5i2L6qqTsTp1Ng==}
+  '@aws-cdk/aws-service-spec@0.1.241':
+    resolution: {integrity: sha512-gil9tXX/KzVaaqfxumEdEq939h9TrtDd159mR0e0hqSMSDjmyi8e7ufwRoEpd+5kfiPQOUX/FQ9PJQOaCii1rQ==}
 
   '@aws-cdk/cloud-assembly-schema@55.7.0':
     resolution: {integrity: sha512-sgGkFDggs9mKQgUrpnMgCDq/suZ6mVpT1925rpemR1M8wempVtVtbT6WeEWsS15jZoxKY9a9xqSQbyG+BdT5aA==}
@@ -280,8 +280,8 @@ packages:
       - jsonschema
       - semver
 
-  '@aws-cdk/integ-runner@2.209.0':
-    resolution: {integrity: sha512-tTQvIWJclql0CriDlc2ZIy8st2Bz6f28tu3iJUATrUb2x8AZwDJxVEijawbNz/rb8Fupo7itvk9nZyWFiVgaRg==}
+  '@aws-cdk/integ-runner@2.210.1':
+    resolution: {integrity: sha512-kkC+CkW9qBsVBFXkCz/Hvjl6VeuCQ1ckZX07l+uP3lgvMkALqQgO6eqCkpffEX9a9j1Y0TNjQT5iROwrQ/Yk9Q==}
     engines: {node: '>= 22.0.0'}
     hasBin: true
 
@@ -292,8 +292,8 @@ packages:
       aws-cdk-lib: ^2.122.0
       constructs: ^10.0.0
 
-  '@aws-cdk/service-spec-types@0.0.305':
-    resolution: {integrity: sha512-0q0uuUeVFpre/7qLahPgu0mx1Phr+B9Uc43UshNK04E9DuovPCfutIG9HN11gH0XzblylkAGL+pAx9h4iYfoZA==}
+  '@aws-cdk/service-spec-types@0.0.307':
+    resolution: {integrity: sha512-c/zQZ/5a2cIjHdwp7AYWnj2SvViYiEQK5JUg4gPZQO3EN+gTKRpM589pZOt6gaZWpMnBsh7goHunPmIVsEerAw==}
 
   '@babel/code-frame@7.27.1':
     resolution: {integrity: sha512-cjQ7ZlQ0Mv3b47hABuTevyTuYN4i+loJKGeV9flcCgIK37cCXRh+L1bd3iBHlynerhQ7BhCkn2BPbQUL+rGqFg==}
@@ -1252,8 +1252,8 @@ packages:
       - yaml
       - mime-types
 
-  aws-cdk@2.1150.0:
-    resolution: {integrity: sha512-As5zs8aeIaBmrX3vFroo1C+oKVAPL0fAmupF9A1uc3oBiRPArQbkdTEEnc6ojcpHx0f7J4U/xKO9nqgV1+l6fQ==}
+  aws-cdk@2.1151.0:
+    resolution: {integrity: sha512-4oR/AQfajnFs5x69z/u6qgsimrG9Wv5feqjCqnhIbdojRqJKnAJBW8lqFgV/+7BWfptKlZyByM/3f33Dgy0D0A==}
     engines: {node: '>= 22.0.0'}
     hasBin: true
 
@@ -2918,23 +2918,23 @@ snapshots:
 
   '@aws-cdk/asset-node-proxy-agent-v6@2.1.3': {}
 
-  '@aws-cdk/aws-service-spec@0.1.239':
+  '@aws-cdk/aws-service-spec@0.1.241':
     dependencies:
-      '@aws-cdk/service-spec-types': 0.0.305
+      '@aws-cdk/service-spec-types': 0.0.307
       '@cdklabs/tskb': 0.0.4
 
   '@aws-cdk/cloud-assembly-schema@55.7.0': {}
 
-  '@aws-cdk/integ-runner@2.209.0':
+  '@aws-cdk/integ-runner@2.210.1':
     dependencies:
-      '@aws-cdk/aws-service-spec': 0.1.239
+      '@aws-cdk/aws-service-spec': 0.1.241
 
   '@aws-cdk/integ-tests-alpha@2.122.0-alpha.0(aws-cdk-lib@2.279.0(constructs@10.8.1))(constructs@10.8.1)':
     dependencies:
       aws-cdk-lib: 2.279.0(constructs@10.8.1)
       constructs: 10.8.1
 
-  '@aws-cdk/service-spec-types@0.0.305':
+  '@aws-cdk/service-spec-types@0.0.307':
     dependencies:
       '@cdklabs/tskb': 0.0.4
 
@@ -3944,7 +3944,7 @@ snapshots:
       '@aws-cdk/cloud-assembly-schema': 55.7.0
       constructs: 10.8.1
 
-  aws-cdk@2.1150.0: {}
+  aws-cdk@2.1151.0: {}
 
   babel-jest@30.5.2(@babel/core@7.28.3(supports-color@8.1.1))(supports-color@8.1.1):
     dependencies:
