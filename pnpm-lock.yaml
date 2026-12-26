@@ -186,8 +186,8 @@ importers:
   .:
     devDependencies:
       '@aws-cdk/integ-runner':
-        specifier: 2.210.1
-        version: 2.210.1
+        specifier: 2.210.2
+        version: 2.210.2
       '@aws-cdk/integ-tests-alpha':
         specifier: 2.122.0-alpha.0
         version: 2.122.0-alpha.0(aws-cdk-lib@2.279.0(constructs@10.8.1))(constructs@10.8.1)
@@ -207,8 +207,8 @@ importers:
         specifier: ^8.75.0
         version: 8.75.0(@typescript/typescript6@6.0.2)(eslint@8.57.1(supports-color@8.1.1))(supports-color@8.1.1)
       aws-cdk:
-        specifier: 2.1151.0
-        version: 2.1151.0
+        specifier: 2.1152.0
+        version: 2.1152.0
       aws-cdk-lib:
         specifier: 2.279.0
         version: 2.279.0(constructs@10.8.1)
@@ -280,8 +280,8 @@ packages:
       - jsonschema
       - semver
 
-  '@aws-cdk/integ-runner@2.210.1':
-    resolution: {integrity: sha512-kkC+CkW9qBsVBFXkCz/Hvjl6VeuCQ1ckZX07l+uP3lgvMkALqQgO6eqCkpffEX9a9j1Y0TNjQT5iROwrQ/Yk9Q==}
+  '@aws-cdk/integ-runner@2.210.2':
+    resolution: {integrity: sha512-P5jjz2omu9NrLDmRkItIMKf+ZW3HtufQeKTflc1olNJITpHg97dqnNrorADPh6qc9rCq6qcR6JEWjOd7NdSedQ==}
     engines: {node: '>= 22.0.0'}
     hasBin: true
 
@@ -1252,8 +1252,8 @@ packages:
       - yaml
       - mime-types
 
-  aws-cdk@2.1151.0:
-    resolution: {integrity: sha512-4oR/AQfajnFs5x69z/u6qgsimrG9Wv5feqjCqnhIbdojRqJKnAJBW8lqFgV/+7BWfptKlZyByM/3f33Dgy0D0A==}
+  aws-cdk@2.1152.0:
+    resolution: {integrity: sha512-3L3p2C0FC62rejd9jbJpPaUVxzrSMzCfDdCpNVe7JmNnxWfNfX+lwca9YIqEH7CJJaXXUnBmpvx6GHxM6QxDrQ==}
     engines: {node: '>= 22.0.0'}
     hasBin: true
 
@@ -2925,7 +2925,7 @@ snapshots:
 
   '@aws-cdk/cloud-assembly-schema@55.7.0': {}
 
-  '@aws-cdk/integ-runner@2.210.1':
+  '@aws-cdk/integ-runner@2.210.2':
     dependencies:
       '@aws-cdk/aws-service-spec': 0.1.241
 
@@ -3944,7 +3944,7 @@ snapshots:
       '@aws-cdk/cloud-assembly-schema': 55.7.0
       constructs: 10.8.1
 
-  aws-cdk@2.1151.0: {}
+  aws-cdk@2.1152.0: {}
 
   babel-jest@30.5.2(@babel/core@7.28.3(supports-color@8.1.1))(supports-color@8.1.1):
     dependencies:
